@@ -1,0 +1,50 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{3ED179B1-3545-4892-91A7-70DD4E39CF0E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClosetCopilot.Api", "src\ClosetCopilot.Api\ClosetCopilot.Api.csproj", "{9D33551D-743E-4EAD-BD32-50E90E96C3A6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClosetCopilot.Core", "src\ClosetCopilot.Core\ClosetCopilot.Core.csproj", "{878EBE38-55CB-4343-8205-70947CA0F93B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClosetCopilot.Infrastructure", "src\ClosetCopilot.Infrastructure\ClosetCopilot.Infrastructure.csproj", "{67B8E4F7-F87B-4CB9-BC90-92A17721B4C2}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{3F2EBBD6-4118-4401-8646-D09594B64977}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClosetCopilot.Tests", "tests\ClosetCopilot.Tests\ClosetCopilot.Tests.csproj", "{5B4B67F0-9291-4B0D-B78C-30B6FC54FDFA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9D33551D-743E-4EAD-BD32-50E90E96C3A6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9D33551D-743E-4EAD-BD32-50E90E96C3A6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9D33551D-743E-4EAD-BD32-50E90E96C3A6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9D33551D-743E-4EAD-BD32-50E90E96C3A6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{878EBE38-55CB-4343-8205-70947CA0F93B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{878EBE38-55CB-4343-8205-70947CA0F93B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{878EBE38-55CB-4343-8205-70947CA0F93B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{878EBE38-55CB-4343-8205-70947CA0F93B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{67B8E4F7-F87B-4CB9-BC90-92A17721B4C2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{67B8E4F7-F87B-4CB9-BC90-92A17721B4C2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{67B8E4F7-F87B-4CB9-BC90-92A17721B4C2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{67B8E4F7-F87B-4CB9-BC90-92A17721B4C2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5B4B67F0-9291-4B0D-B78C-30B6FC54FDFA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5B4B67F0-9291-4B0D-B78C-30B6FC54FDFA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5B4B67F0-9291-4B0D-B78C-30B6FC54FDFA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5B4B67F0-9291-4B0D-B78C-30B6FC54FDFA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{9D33551D-743E-4EAD-BD32-50E90E96C3A6} = {3ED179B1-3545-4892-91A7-70DD4E39CF0E}
+		{878EBE38-55CB-4343-8205-70947CA0F93B} = {3ED179B1-3545-4892-91A7-70DD4E39CF0E}
+		{67B8E4F7-F87B-4CB9-BC90-92A17721B4C2} = {3ED179B1-3545-4892-91A7-70DD4E39CF0E}
+		{5B4B67F0-9291-4B0D-B78C-30B6FC54FDFA} = {3F2EBBD6-4118-4401-8646-D09594B64977}
+	EndGlobalSection
+EndGlobal

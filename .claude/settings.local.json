@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p backend)",
+      "Bash(dotnet new:*)",
+      "Bash(dotnet sln:*)",
+      "Bash(dotnet add:*)",
+      "Bash(dir:*)",
+      "Bash(dotnet build:*)",
+      "Bash(echo \"EXIT:$?\")",
+      "Bash(powershell -Command \"cd 'C:\\\\_CODE\\\\closet-copilot-claude\\\\backend'; dotnet build 2>&1\")",
+      "Bash(cmd /c \"dotnet build 2>&1\")",
+      "Bash(tee /tmp/build_output.txt)",
+      "Read(//tmp/**)",
+      "Bash(cmd /c \"C:\\\\temp\\\\build.bat\")",
+      "Bash(mkdir:*)",
+      "Bash(powershell -ExecutionPolicy Bypass -File \"C:\\\\_CODE\\\\closet-copilot-claude\\\\backend\\\\build.ps1\")",
+      "Bash(powershell -ExecutionPolicy Bypass -Command \"dotnet build 'C:\\\\_CODE\\\\closet-copilot-claude\\\\backend\\\\ClosetCopilot.sln' 2>&1 | Out-File 'C:\\\\_CODE\\\\closet-copilot-claude\\\\backend\\\\build_output.txt' -Encoding utf8\")",
+      "Bash(cmd /c \"dir C:\\\\_CODE\\\\closet-copilot-claude\")",
+      "Bash(npm --version)",
+      "Bash(npx expo:*)",
+      "Bash(npm -v)",
+      "Bash(powershell -Command \"node -v; npm -v\" 2>&1)"
+    ]
+  }
+}
